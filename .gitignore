@@ -1,0 +1,13 @@
+# kredensial
+.qiskit/
+*.env
+qiskit-ibm.json
+
+# cache Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# materi dari dosen (jangan diunggah)
+TOR Proyek UAS.pdf
+D_modul_dj_ibm.pdf

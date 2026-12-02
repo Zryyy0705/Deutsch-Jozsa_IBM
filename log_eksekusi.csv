@@ -1,0 +1,12 @@
+no,waktu,job_id,backend,rangkaian,shot,pemakaian_RU,catatan
+1,2026-11-20T16:40:32,dc01b0uq4uuc73a1t1l0,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",1000,0.08,job uji
+2,2026-11-20T17:04:33,dc01mceq4uuc73a1tib0,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",4000,0.22,repetisi 1
+3,2026-11-20T17:05:18,dc01mnlhdvas73biqit0,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",4000,0.22,repetisi 2
+4,2026-11-20T17:07:14,dc01nklhdvas73biqkdg,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",4000,0.22,repetisi 3
+5,2026-11-20T17:08:08,dc01o25s2omc7388k50g,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",4000,0.22,repetisi 4
+6,2026-11-20T17:09:19,dc01ojthdvas73biqli0,ibm_kingston,"D1-D4, J1-J4, P2 (11 rangkaian)",4000,0.22,repetisi 5
+7,2026-11-20T17:27:21,dc0212anj2vs73ddb310,ibm_kingston,"P1 n=4,5,6,8,10 (15 rangkaian)",4000,0.29,P1 repetisi 1
+8,2026-11-20T17:30:12,dc022d2nj2vs73ddb5g0,ibm_kingston,"P1 n=4,5,6,8,10 (15 rangkaian)",4000,0.29,P1 repetisi 2
+9,2026-11-20T17:30:55,dc022nthdvas73bira30,ibm_kingston,"P1 n=4,5,6,8,10 (15 rangkaian)",4000,0.29,P1 repetisi 3
+10,2026-11-20T17:31:33,dc0231ds2omc7388kpvg,ibm_kingston,"P1 n=4,5,6,8,10 (15 rangkaian)",4000,0.29,P1 repetisi 4
+11,2026-11-20T17:32:14,dc023binj2vs73ddb76g,ibm_kingston,"P1 n=4,5,6,8,10 (15 rangkaian)",4000,0.29,P1 repetisi 5

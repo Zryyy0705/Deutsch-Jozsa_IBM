@@ -1,0 +1,107 @@
+{
+  "P1_n4_konstan": {
+    "n": 4,
+    "jenis": "konstan",
+    "probs": {
+      "0000": 1.0
+    }
+  },
+  "P1_n4_x0": {
+    "n": 4,
+    "jenis": "seimbang",
+    "probs": {
+      "1000": 1.0
+    }
+  },
+  "P1_n4_paritas": {
+    "n": 4,
+    "jenis": "seimbang",
+    "probs": {
+      "1111": 1.0
+    }
+  },
+  "P1_n5_konstan": {
+    "n": 5,
+    "jenis": "konstan",
+    "probs": {
+      "00000": 1.0
+    }
+  },
+  "P1_n5_x0": {
+    "n": 5,
+    "jenis": "seimbang",
+    "probs": {
+      "10000": 1.0
+    }
+  },
+  "P1_n5_paritas": {
+    "n": 5,
+    "jenis": "seimbang",
+    "probs": {
+      "11111": 1.0
+    }
+  },
+  "P1_n6_konstan": {
+    "n": 6,
+    "jenis": "konstan",
+    "probs": {
+      "000000": 1.0
+    }
+  },
+  "P1_n6_x0": {
+    "n": 6,
+    "jenis": "seimbang",
+    "probs": {
+      "100000": 1.0
+    }
+  },
+  "P1_n6_paritas": {
+    "n": 6,
+    "jenis": "seimbang",
+    "probs": {
+      "111111": 1.0
+    }
+  },
+  "P1_n8_konstan": {
+    "n": 8,
+    "jenis": "konstan",
+    "probs": {
+      "00000000": 1.0
+    }
+  },
+  "P1_n8_x0": {
+    "n": 8,
+    "jenis": "seimbang",
+    "probs": {
+      "10000000": 1.0
+    }
+  },
+  "P1_n8_paritas": {
+    "n": 8,
+    "jenis": "seimbang",
+    "probs": {
+      "11111111": 1.0
+    }
+  },
+  "P1_n10_konstan": {
+    "n": 10,
+    "jenis": "konstan",
+    "probs": {
+      "0000000000": 1.0
+    }
+  },
+  "P1_n10_x0": {
+    "n": 10,
+    "jenis": "seimbang",
+    "probs": {
+      "1000000000": 1.0
+    }
+  },
+  "P1_n10_paritas": {
+    "n": 10,
+    "jenis": "seimbang",
+    "probs": {
+      "1111111111": 1.0
+    }
+  }
+}

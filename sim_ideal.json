@@ -1,0 +1,90 @@
+{
+  "D1": {
+    "n": 1,
+    "jenis": "konstan",
+    "probs": {
+      "0": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "D2": {
+    "n": 1,
+    "jenis": "konstan",
+    "probs": {
+      "0": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "D3": {
+    "n": 1,
+    "jenis": "seimbang",
+    "probs": {
+      "1": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "D4": {
+    "n": 1,
+    "jenis": "seimbang",
+    "probs": {
+      "1": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "J1": {
+    "n": 3,
+    "jenis": "konstan",
+    "probs": {
+      "000": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "J2": {
+    "n": 3,
+    "jenis": "konstan",
+    "probs": {
+      "000": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "J3": {
+    "n": 3,
+    "jenis": "seimbang",
+    "probs": {
+      "100": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "J4": {
+    "n": 3,
+    "jenis": "seimbang",
+    "probs": {
+      "111": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "P2_J1": {
+    "n": 3,
+    "jenis": "konstan",
+    "probs": {
+      "000": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "P2_J3": {
+    "n": 3,
+    "jenis": "seimbang",
+    "probs": {
+      "100": 1.0
+    },
+    "P_sukses": 1.0
+  },
+  "P2_J4": {
+    "n": 3,
+    "jenis": "seimbang",
+    "probs": {
+      "111": 1.0
+    },
+    "P_sukses": 1.0
+  }
+}
