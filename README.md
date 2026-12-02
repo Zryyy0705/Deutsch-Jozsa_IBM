@@ -7,8 +7,7 @@ IBM `ibm_kingston` (Heron r2), lalu menganalisis sumber galatnya.
 Penjelasan lengkap (setup, isi tiap file, cara membaca rangkaian & grafik,
 turunan analitik) ada di **`panduan_lengkap.pdf`**.
 
-> Repo ini privat untuk anggota kelompok. Jangan dijadikan publik sebelum
-> penilaian selesai.
+Repo: https://github.com/Zryyy0705/Deutsch-Jozsa_IBM
 
 ---
 
@@ -17,6 +16,8 @@ turunan analitik) ada di **`panduan_lengkap.pdf`**.
 Python 3.10–3.12 (kelompok memakai 3.11).
 
 ```powershell
+git clone https://github.com/Zryyy0705/Deutsch-Jozsa_IBM.git
+cd Deutsch-Jozsa_IBM
 pip install -r requirements.txt
 python -c "import qiskit, qiskit_ibm_runtime; print(qiskit.__version__, qiskit_ibm_runtime.__version__)"
 ```
