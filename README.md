@@ -9,6 +9,38 @@ Repo: https://github.com/Zryyy0705/Deutsch-Jozsa_IBM
 Penjelasan lengkap (isi tiap file, cara membaca rangkaian dan grafik, turunan
 analitik) ada di `panduan_lengkap.pdf`.
 
+## Kelompok
+
+| Nama | NIM |
+|---|---|
+| Achmad Fadhil | 13223045 |
+| Johanna Sekar Mumpuni | 13223061 |
+| Fahrian Maulana Fazry Nuriady | 13223073 |
+| Muhammad Falih Rosyidi | 13223095 |
+| Ramadhan Abhinawa Herawanto | 13223096 |
+
+## Deliverable
+
+| Deliverable | Lokasi |
+|---|---|
+| Laporan (termasuk deklarasi kontribusi dan deklarasi AI) | `laporan/Laporan_Tubes_EL4043_DJ_IBM.pdf` |
+| Kode | `analisis/*.py` (versi yang menghasilkan data laporan) |
+| Data mentah hasil pengukuran | `analisis/data/raw/` (counts per job), `analisis/data/calibration/` (snapshot kalibrasi per job), `analisis/log_eksekusi.csv` (job ID dan pemakaian RU) |
+| Video presentasi | lihat tautan di bawah |
+
+Video presentasi: _tautan menyusul_
+
+### Pemetaan lampiran laporan ke file
+
+| Lampiran laporan | File di repo |
+|---|---|
+| A. Turunan analitik | `analisis/sim_ideal.json`, `analisis/data/sim_ideal_p1.json` (hasil simulasi yang dicocokkan) |
+| B. Diagram rangkaian logis dan hasil transpilasi | `analisis/figures/rangkaian/`, `analisis/data/transpiled/` |
+| C. Grafik batang per rangkaian | `analisis/figures/batang_*.png` |
+| D. Data lengkap | `analisis/hasil/hasil_analisis.xlsx` |
+| E. Contoh hitungan manual | `analisis/data/raw/rep1.json` (counts yang dipakai) |
+| F. Log eksekusi | `analisis/log_eksekusi.csv` |
+
 ## Tujuan eksperimen
 
 ### Algoritma yang dipakai
@@ -92,6 +124,7 @@ di laporan.
 
 ```
 Deutsch-Jozsa_IBM/
+├── laporan/    laporan akhir (PDF)
 ├── analisis/   kode + data kelompok yang dipakai di laporan (eksekusi 20 Nov 2026)
 ├── latihan/    kode yang sama, data/log/hasil/figures masih kosong
 ├── panduan_lengkap.pdf

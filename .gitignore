@@ -11,3 +11,12 @@ __pycache__/
 # materi dari dosen (jangan diunggah)
 TOR Proyek UAS.pdf
 D_modul_dj_ibm.pdf
+
+# output percobaan di folder latihan (hasil akun masing-masing, tidak ikut repo)
+latihan/data/**
+latihan/figures/**
+latihan/hasil/**
+latihan/sim_ideal.json
+latihan/log_eksekusi.csv
+!latihan/**/
+!latihan/**/.gitkeep
