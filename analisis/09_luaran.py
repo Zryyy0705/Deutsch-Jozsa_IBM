@@ -4,7 +4,7 @@ Input : sim_ideal.json, data/sim_ideal_p1.json, data/raw/*.json, data/calibratio
         data/transpiled/*, log_eksekusi.csv
 Output: hasil/hasil_analisis.xlsx, figures/*.png, figures/rangkaian/*.png
 
-Sumber rumus (lihat juga panduan_lengkap.pdf, bagian analitik):
+Sumber rumus (lihat juga laporan, Lampiran A):
 - P_sukses, A_bal: Modul Proyek D, Bagian 2.5 (analitik A6)
 - SD, SE, sigma_shot = sqrt(P(1-P)/N): J. R. Taylor, An Introduction to Error Analysis (1997) (analitik A9)
 - TVD = 0.5 * sum|p - q|: https://en.wikipedia.org/wiki/Total_variation_distance_of_probability_measures
